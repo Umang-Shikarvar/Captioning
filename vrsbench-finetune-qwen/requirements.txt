@@ -1,0 +1,10 @@
+torch>=2.0.0
+transformers>=4.40.0
+accelerate>=1.18.0
+datasets>=2.10.0
+torchvision
+Pillow
+sentencepiece
+tokenizers
+scipy
+fsspec
